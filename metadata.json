@@ -1,0 +1,6 @@
+{
+  "name": "Doc Research Assistant",
+  "description": "A simplified, elegant document research assistant using in-memory semantic retrieval and Google Gemini to chat pages-by-pages with uploaded PDF files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
